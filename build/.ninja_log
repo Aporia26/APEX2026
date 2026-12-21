@@ -1,0 +1,16 @@
+# ninja log v7
+47	1082	8194772054264204	CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/glad.c.obj	8c46c6adc0aa80ee
+39	1118	8194772054175033	CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/backends/imgui_impl_opengl3.cpp.obj	83ecb0d58ccd4e76
+32	1375	8194772054111763	CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/backends/imgui_impl_glfw.cpp.obj	50503dcdae4c8f14
+18	1584	8194772053967177	CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/imgui_tables.cpp.obj	2c6c7891408aa5ab
+11	2161	8194772053776567	CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/imgui_draw.cpp.obj	dd8c4002f0d160ed
+25	2276	8194772054032181	CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/imgui_widgets.cpp.obj	8701d5c0e080245b
+3	3387	8194772053776567	CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/imgui.cpp.obj	15f6c5952e67ca59
+3388	3586	8194772087661318	libAPEX_ThirdParty.a	6c3c622fd22b3244
+15	2319	8194831582263031	CMakeFiles/APEX.dir/cmake_pch.hxx.gch	9753a151b451704
+2325	2619	8194831605462956	CMakeFiles/APEX.dir/src/app/main.cpp.obj	ad89fe6a5ec59d7e
+28	494	8194845148056887	CMakeFiles/APEX.dir/src/app/Engine.cpp.obj	9836392a98e81115
+2333	3012	8194831605557281	CMakeFiles/APEX.dir/src/core/Window.cpp.obj	a4a6ed28bca059c9
+2340	9893	8194831605620384	CMakeFiles/APEX.dir/src/core/debug/Log.cpp.obj	403b32241e18458b
+572	1089	8194848304613822	C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/APEX.exe	d0dfd93ffde69bd6
+7	572	8194848298965430	CMakeFiles/APEX.dir/src/core/Input.cpp.obj	783620d15d96de2f

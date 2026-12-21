@@ -1,0 +1,35 @@
+[2026-12-20 21:17:15.548] [info] Logger initialized
+[2026-12-20 21:17:17.488] [info] VSync: ON
+[2026-12-20 21:17:17.489] [info] Window initialized: '~ APEX ENGINE ~' (1280x720)
+[2026-12-20 21:17:17.489] [info] Input system initialized
+[2026-12-20 21:17:17.489] [info] OS: Windows
+[2026-12-20 21:17:17.489] [info] Working Directory: C:\Users\chakr\Desktop\Projects\Programming\Game_Engine\Engine
+[2026-12-20 21:17:17.489] [info] GPU Vendor: NVIDIA Corporation
+[2026-12-20 21:17:17.489] [info] GPU Renderer: NVIDIA GeForce RTX 4050 Laptop GPU/PCIe/SSE2
+[2026-12-20 21:17:17.490] [info] OpenGL Version: 4.6.0 NVIDIA 621.40
+[2026-12-20 21:17:19.510] [info] Mouse Pressed: Mouse Left
+[2026-12-20 21:17:20.777] [info] Mouse Pressed: Mouse Right
+[2026-12-20 21:17:21.627] [info] Mouse Pressed: Mouse Middle
+[2026-12-20 21:17:27.427] [info] Key Pressed: W (87)
+[2026-12-20 21:17:30.593] [info] Key Pressed: A (65)
+[2026-12-20 21:17:30.760] [info] Key Pressed: S (83)
+[2026-12-20 21:17:30.993] [info] Key Pressed: D (68)
+[2026-12-20 21:17:33.293] [info] Key Pressed: Left Alt (342)
+[2026-12-20 21:17:37.644] [info] Key Pressed: F11 (300)
+[2026-12-20 21:17:37.661] [info] Framebuffer resized: 1920x1200
+[2026-12-20 21:17:37.661] [info] Entered Fullscreen (1920x1200 @ 60Hz)
+[2026-12-20 21:17:41.193] [info] Mouse Pressed: Mouse Left
+[2026-12-20 21:17:41.376] [info] Mouse Pressed: Mouse Left
+[2026-12-20 21:17:42.376] [info] Mouse Pressed: Mouse Left
+[2026-12-20 21:17:42.914] [info] Mouse Pressed: Mouse Left
+[2026-12-20 21:17:43.097] [info] Mouse Pressed: Mouse Left
+[2026-12-20 21:17:43.264] [info] Mouse Pressed: Mouse Left
+[2026-12-20 21:17:47.051] [info] Key Pressed: Left Alt (342)
+[2026-12-20 21:17:47.751] [info] Key Pressed: F11 (300)
+[2026-12-20 21:17:47.776] [info] Framebuffer resized: 1280x720
+[2026-12-20 21:17:47.781] [info] Restored Windowed Mode (1280x720)
+[2026-12-20 21:17:59.976] [info] Key Pressed: Escape (256)
+[2026-12-20 21:17:59.977] [warning] Window force-close triggered!
+[2026-12-20 21:17:59.993] [info] Destroying window '~ APEX ENGINE ~'
+[2026-12-20 21:18:00.126] [info] GLFW shutdown & clean
+[2026-12-20 21:18:00.126] [info] Shutting down logger

@@ -1,0 +1,86 @@
+[
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -o CMakeFiles\\APEX_ThirdParty.dir\\C_\\Developer\\src\\imgui\\imgui.cpp.obj -c C:\\Developer\\src\\imgui\\imgui.cpp",
+  "file": "C:/Developer/src/imgui/imgui.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/imgui.cpp.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -o CMakeFiles\\APEX_ThirdParty.dir\\C_\\Developer\\src\\imgui\\imgui_draw.cpp.obj -c C:\\Developer\\src\\imgui\\imgui_draw.cpp",
+  "file": "C:/Developer/src/imgui/imgui_draw.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/imgui_draw.cpp.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -o CMakeFiles\\APEX_ThirdParty.dir\\C_\\Developer\\src\\imgui\\imgui_tables.cpp.obj -c C:\\Developer\\src\\imgui\\imgui_tables.cpp",
+  "file": "C:/Developer/src/imgui/imgui_tables.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/imgui_tables.cpp.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -o CMakeFiles\\APEX_ThirdParty.dir\\C_\\Developer\\src\\imgui\\imgui_widgets.cpp.obj -c C:\\Developer\\src\\imgui\\imgui_widgets.cpp",
+  "file": "C:/Developer/src/imgui/imgui_widgets.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/imgui_widgets.cpp.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -o CMakeFiles\\APEX_ThirdParty.dir\\C_\\Developer\\src\\imgui\\backends\\imgui_impl_glfw.cpp.obj -c C:\\Developer\\src\\imgui\\backends\\imgui_impl_glfw.cpp",
+  "file": "C:/Developer/src/imgui/backends/imgui_impl_glfw.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/backends/imgui_impl_glfw.cpp.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -o CMakeFiles\\APEX_ThirdParty.dir\\C_\\Developer\\src\\imgui\\backends\\imgui_impl_opengl3.cpp.obj -c C:\\Developer\\src\\imgui\\backends\\imgui_impl_opengl3.cpp",
+  "file": "C:/Developer/src/imgui/backends/imgui_impl_opengl3.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/imgui/backends/imgui_impl_opengl3.cpp.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -o CMakeFiles\\APEX_ThirdParty.dir\\C_\\Developer\\src\\glad.c.obj -c C:\\Developer\\src\\glad.c",
+  "file": "C:/Developer/src/glad.c",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX_ThirdParty.dir/C_/Developer/src/glad.c.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/vendor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/app -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/backend -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/debug -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/editor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/renderer -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/scene -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -Winvalid-pch -x c++-header -include C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/cmake_pch.hxx -o CMakeFiles\\APEX.dir\\cmake_pch.hxx.gch -c C:\\Users\\chakr\\Desktop\\Projects\\Programming\\Game_Engine\\Engine\\build\\CMakeFiles\\APEX.dir\\cmake_pch.hxx.cxx",
+  "file": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/cmake_pch.hxx.cxx",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/cmake_pch.hxx.gch"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/vendor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/app -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/backend -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/debug -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/editor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/renderer -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/scene -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -Winvalid-pch -include C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/cmake_pch.hxx -o CMakeFiles\\APEX.dir\\src\\app\\Engine.cpp.obj -c C:\\Users\\chakr\\Desktop\\Projects\\Programming\\Game_Engine\\Engine\\src\\app\\Engine.cpp",
+  "file": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/app/Engine.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/src/app/Engine.cpp.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/vendor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/app -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/backend -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/debug -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/editor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/renderer -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/scene -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -Winvalid-pch -include C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/cmake_pch.hxx -o CMakeFiles\\APEX.dir\\src\\app\\main.cpp.obj -c C:\\Users\\chakr\\Desktop\\Projects\\Programming\\Game_Engine\\Engine\\src\\app\\main.cpp",
+  "file": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/app/main.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/src/app/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/vendor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/app -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/backend -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/debug -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/editor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/renderer -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/scene -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -Winvalid-pch -include C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/cmake_pch.hxx -o CMakeFiles\\APEX.dir\\src\\core\\Input.cpp.obj -c C:\\Users\\chakr\\Desktop\\Projects\\Programming\\Game_Engine\\Engine\\src\\core\\Input.cpp",
+  "file": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/Input.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/src/core/Input.cpp.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/vendor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/app -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/backend -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/debug -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/editor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/renderer -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/scene -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -Winvalid-pch -include C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/cmake_pch.hxx -o CMakeFiles\\APEX.dir\\src\\core\\Window.cpp.obj -c C:\\Users\\chakr\\Desktop\\Projects\\Programming\\Game_Engine\\Engine\\src\\core\\Window.cpp",
+  "file": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/Window.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/src/core/Window.cpp.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/vendor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/app -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/backend -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/debug -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/editor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/renderer -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/scene -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -Winvalid-pch -include C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/cmake_pch.hxx -o CMakeFiles\\APEX.dir\\src\\core\\backend\\Shader.cpp.obj -c C:\\Users\\chakr\\Desktop\\Projects\\Programming\\Game_Engine\\Engine\\src\\core\\backend\\Shader.cpp",
+  "file": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/backend/Shader.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/src/core/backend/Shader.cpp.obj"
+},
+{
+  "directory": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_INCLUDE_NONE -DSPDLOG_ACTIVE_LEVEL=0 -D_CRT_SECURE_NO_WARNINGS -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/vendor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/app -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/backend -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/debug -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/editor -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/renderer -IC:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/scene -IC:/Developer/include -IC:/Developer/include/imgui -IC:/Developer/include/imgui/backends -g -std=c++20 -pipe -finput-charset=UTF-8 -fexec-charset=UTF-8 -Winvalid-pch -include C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/cmake_pch.hxx -o CMakeFiles\\APEX.dir\\src\\core\\debug\\Log.cpp.obj -c C:\\Users\\chakr\\Desktop\\Projects\\Programming\\Game_Engine\\Engine\\src\\core\\debug\\Log.cpp",
+  "file": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/src/core/debug/Log.cpp",
+  "output": "C:/Users/chakr/Desktop/Projects/Programming/Game_Engine/Engine/build/CMakeFiles/APEX.dir/src/core/debug/Log.cpp.obj"
+}
+]
