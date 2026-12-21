@@ -7,9 +7,9 @@ namespace APEX
 {
     enum class CursorMode
     {
-        Normal,   // Visible, free movement (Editor)
-        Hidden,   // Invisible when over window
-        Disabled  // Locked & hidden (FPS Camera)
+        Normal,   
+        Hidden,   
+        Disabled  
     };
 
     struct WindowConfig
