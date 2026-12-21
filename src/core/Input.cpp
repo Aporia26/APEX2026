@@ -141,7 +141,6 @@ namespace APEX
             GLFWwindow* window = Window::GetNativeWindow();
             if (!window) return;
 
-            // Snapshot previous frame's states BEFORE Window::PollEvents() updates current states!
             s_KeyDownLastFrame = s_KeyDown;
             s_MouseDownLastFrame = s_MouseDown;
 
