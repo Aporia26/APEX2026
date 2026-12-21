@@ -55,3 +55,8 @@ imgui.ini
 *.suo
 .DS_Store
 Thumbs.db
+
+# Allow third-party binaries inside vendor/ so anyone can clone & build
+!vendor/**/*.lib
+!vendor/**/*.a
+!vendor/**/*.dll
