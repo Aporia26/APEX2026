@@ -1,0 +1,57 @@
+# ==========================================
+# 1. BUILD FOLDERS & CMAKE ARTIFACTS
+# ==========================================
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+
+# ==========================================
+# 2. COMPILED BINARIES & COPIED DLLS
+# ==========================================
+# Covers APEX.exe, libAPEX_ThirdParty.a, libassimp-6.dll, OpenAL32.dll
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.o
+*.obj
+
+# ==========================================
+# 3. RUNTIME LOGS & EDITOR STATE
+# ==========================================
+# Covers apex_editor.log (spdlog) and ImGui window layouts
+*.log
+imgui.ini
+
+# ==========================================
+# 4. SHADERS & BLENDER TEMP FILES
+# ==========================================
+# Tracks raw shaders in shaders/ and models in assets/ & content/
+*.spv
+*.blend1
+*.blend2
+*.blend3
+
+# ==========================================
+# 5. IDE & OS CLUTTER
+# ==========================================
+.vscode/
+.vs/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
