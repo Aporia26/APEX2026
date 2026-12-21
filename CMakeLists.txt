@@ -29,9 +29,14 @@ foreach(CONFIG_TYPE DEBUG RELEASE RELWITHDEBINFO MINSIZEREL)
 endforeach()
 
 # =========================================================================
-#  2. CENTRALIZED DEPENDENCY MAPPING (C:/Developer)
+#  2. CENTRALIZED DEPENDENCY MAPPING (LOCAL C:/Developer OR REPO vendor/)
 # =========================================================================
-set(GRAPHICS_ROOT      "C:/Developer")
+if(EXISTS "C:/Developer")
+    set(GRAPHICS_ROOT "C:/Developer")
+else()
+    set(GRAPHICS_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/vendor")
+endif()
+
 set(DEVELOPER_SRC_DIR  "${GRAPHICS_ROOT}/src")
 set(DEVELOPER_INC_DIR  "${GRAPHICS_ROOT}/include")
 set(DEVELOPER_LIB_DIR  "${GRAPHICS_ROOT}/lib")
@@ -40,21 +45,19 @@ set(DEVELOPER_BIN_DIR  "${GRAPHICS_ROOT}/bin")
 # =========================================================================
 #  3. AUTOMATIC SOURCE & SUBFOLDER HIERARCHY DISCOVERY
 # =========================================================================
-# Only compile translation units (.cpp/.c); headers are tracked automatically by PCH/Ninja
 file(GLOB_RECURSE PROJECT_SOURCES
     "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/src/*.c"
 )
 
-file(GLOB_RECURSE VENDOR_SOURCES
+# Only glob root vendor/ files (excludes vendor/src/imgui which APEX_ThirdParty compiles)
+file(GLOB VENDOR_SOURCES
     "${CMAKE_CURRENT_SOURCE_DIR}/vendor/*.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/vendor/*.c"
 )
 
-# Automatically collect every subfolder inside src/ and vendor/ as an include path
 file(GLOB_RECURSE ALL_PROJECT_DIRS LIST_DIRECTORIES true
     "${CMAKE_CURRENT_SOURCE_DIR}/src/*"
-    "${CMAKE_CURRENT_SOURCE_DIR}/vendor/*"
 )
 set(PROJECT_INCLUDE_DIRS
     "${CMAKE_CURRENT_SOURCE_DIR}/src"
@@ -65,6 +68,7 @@ foreach(DIR ${ALL_PROJECT_DIRS})
         list(APPEND PROJECT_INCLUDE_DIRS "${DIR}")
     endif()
 endforeach()
+
 
 # Centralized ImGui (Docking Branch) & GLAD sources
 set(IMGUI_SOURCES
